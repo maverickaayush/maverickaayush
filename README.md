@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
-- `CRITICAL` [CVE-2026-69179](https://github.com/advisories/GHSA-7wwv-x6mc-pxqx) | TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager | 2026-11-25
-- `CRITICAL` [CVE-2026-69178](https://github.com/advisories/GHSA-743w-g9pf-8p94) | TastyIgniter mail template editor allows remote code execution via server-side template inje... | 2026-11-25
-- `CRITICAL` [CVE-2026-64670](https://github.com/advisories/GHSA-crj3-q72p-ggqm) | waline/client vulnerable to stored XSS through unsanitized comment edit previews | 2026-11-25
-- `CRITICAL` [CVE-2026-59726](https://github.com/advisories/GHSA-c4hm-4h84-2cf3) | ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose depl... | 2026-11-24
-- `CRITICAL` [CVE-2026-133469](https://github.com/advisories/GHSA-2r3w-c2vx-fv5g) | Xen Orchestra: Empty-object login token | 2026-11-23
+- `CRITICAL` [CVE-2026-140016](https://github.com/advisories/GHSA-pf93-24xc-xgxc) | websocket-driver: Message corruption and denial of service triggered by crafted client message | 2026-12-01
+- `CRITICAL` [CVE-2026-140004](https://github.com/advisories/GHSA-v36f-rjg3-3v46) | websocket-driver: Message corruption and denial of service triggered by crafted client message | 2026-12-01
+- `CRITICAL` [CVE-2026-137199](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) | cross-spawn: Command injection on Windows when spawning batch files | 2026-12-01
+- `CRITICAL` [CVE-2026-135388](https://github.com/advisories/GHSA-7c2r-jhm9-43vf) | Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation | 2026-11-30
+- `CRITICAL` [CVE-2026-134019](https://github.com/advisories/GHSA-3r7g-mq96-7hhc) | PyTables: Remote code execution via auto-unpickled HDF5 attributes | 2026-11-30
 
-<sub>Source: GitHub Advisory Database | synced 2026-11-30 13:42 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-01 21:07 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
