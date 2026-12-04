@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
+- `CRITICAL` [CVE-2026-65840](https://github.com/advisories/GHSA-vxjw-gv4f-vq58) | Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover | 2026-12-03
 - `CRITICAL` [CVE-2026-135389](https://github.com/advisories/GHSA-hhpj-h56m-9f2p) | Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching | 2026-12-03
 - `CRITICAL` [CVE-2026-140016](https://github.com/advisories/GHSA-pf93-24xc-xgxc) | websocket-driver: Message corruption and denial of service triggered by crafted client message | 2026-12-01
 - `CRITICAL` [CVE-2026-140004](https://github.com/advisories/GHSA-v36f-rjg3-3v46) | websocket-driver: Message corruption and denial of service triggered by crafted client message | 2026-12-01
 - `CRITICAL` [CVE-2026-137199](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) | cross-spawn: Command injection on Windows when spawning batch files | 2026-12-01
-- `CRITICAL` [CVE-2026-135388](https://github.com/advisories/GHSA-7c2r-jhm9-43vf) | Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation | 2026-11-30
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-03 02:19 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-04 04:17 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
