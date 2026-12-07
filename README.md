@@ -75,7 +75,7 @@ Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 - `CRITICAL` [CVE-2026-140016](https://github.com/advisories/GHSA-pf93-24xc-xgxc) | websocket-driver: Message corruption and denial of service triggered by crafted client message | 2026-12-01
 - `CRITICAL` [CVE-2026-140004](https://github.com/advisories/GHSA-v36f-rjg3-3v46) | websocket-driver: Message corruption and denial of service triggered by crafted client message | 2026-12-01
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-06 11:55 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-07 13:28 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
