@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
+- `CRITICAL` [CVE-2026-64854](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp) | Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of... | 2026-12-07
+- `CRITICAL` [CVE-2026-104088](https://github.com/advisories/GHSA-rh46-vc3j-w2w3) | OpenBao - Internal Operation Dispatching Leads to Token Creation | 2026-12-07
 - `CRITICAL` [CVE-2026-68548](https://github.com/advisories/GHSA-vm84-8c4p-64hx) | Algernon: Authorization bypass on case-insensitive filesystems | 2026-12-04
 - `CRITICAL` [CVE-2026-65840](https://github.com/advisories/GHSA-vxjw-gv4f-vq58) | Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover | 2026-12-03
 - `CRITICAL` [CVE-2026-135389](https://github.com/advisories/GHSA-hhpj-h56m-9f2p) | Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching | 2026-12-03
-- `CRITICAL` [CVE-2026-140016](https://github.com/advisories/GHSA-pf93-24xc-xgxc) | websocket-driver: Message corruption and denial of service triggered by crafted client message | 2026-12-01
-- `CRITICAL` [CVE-2026-140004](https://github.com/advisories/GHSA-v36f-rjg3-3v46) | websocket-driver: Message corruption and denial of service triggered by crafted client message | 2026-12-01
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-07 13:28 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-08 14:28 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
