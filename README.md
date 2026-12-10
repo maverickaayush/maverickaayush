@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
-- `CRITICAL` [CVE-2026-126837](https://github.com/advisories/GHSA-qmhq-mh7j-xr7c) | MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain | 2026-12-08
-- `CRITICAL` [CVE-2026-82401](https://github.com/advisories/GHSA-2grc-qr7q-6m36) | Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary | 2026-12-08
-- `CRITICAL` [CVE-2026-64854](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp) | Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of... | 2026-12-07
-- `CRITICAL` [CVE-2026-104088](https://github.com/advisories/GHSA-rh46-vc3j-w2w3) | OpenBao - Internal Operation Dispatching Leads to Token Creation | 2026-12-07
-- `CRITICAL` [CVE-2026-68548](https://github.com/advisories/GHSA-vm84-8c4p-64hx) | Algernon: Authorization bypass on case-insensitive filesystems | 2026-12-04
+- `CRITICAL` [CVE-2026-129245](https://github.com/advisories/GHSA-hgm3-wq4h-8vvq) | GeoServer: Unauthenticated remote command execution via WFS stored query chain | 2026-12-09
+- `CRITICAL` [CVE-2026-129311](https://github.com/advisories/GHSA-7h2h-f5h3-mjg5) | Enclave: Sandbox escape through host-realm functions behind the membrane in enclave-vm/core | 2026-12-09
+- `CRITICAL` [CVE-2026-95856](https://github.com/advisories/GHSA-m9x7-h9px-p447) | CircleCI MCP Server: Unauthenticated command injection in runevaluationtests leads to RCE in... | 2026-12-09
+- `CRITICAL` [CVE-2026-95855](https://github.com/advisories/GHSA-jwj7-74jh-p5c4) | CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT | 2026-12-09
+- `CRITICAL` [CVE-2026-110796](https://github.com/advisories/GHSA-45f2-5q3r-xgg6) | ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2 | 2026-12-09
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-09 16:45 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-10 18:13 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
