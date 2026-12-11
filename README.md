@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
+- `CRITICAL` [CVE-2026-63631](https://github.com/advisories/GHSA-r7g8-78wq-m666) | Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorizati... | 2026-12-11
+- `CRITICAL` [CVE-2026-77402](https://github.com/advisories/GHSA-c84m-p8px-4wpx) | Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write | 2026-12-11
+- `CRITICAL` [CVE-2026-77624](https://github.com/advisories/GHSA-xx8h-gw9m-m95p) | Kargo: Privilege escalation via Generic Resource Creation API Endpoints | 2026-12-11
 - `CRITICAL` [CVE-2026-129245](https://github.com/advisories/GHSA-hgm3-wq4h-8vvq) | GeoServer: Unauthenticated remote command execution via WFS stored query chain | 2026-12-09
 - `CRITICAL` [CVE-2026-129311](https://github.com/advisories/GHSA-7h2h-f5h3-mjg5) | Enclave: Sandbox escape through host-realm functions behind the membrane in enclave-vm/core | 2026-12-09
-- `CRITICAL` [CVE-2026-95856](https://github.com/advisories/GHSA-m9x7-h9px-p447) | CircleCI MCP Server: Unauthenticated command injection in runevaluationtests leads to RCE in... | 2026-12-09
-- `CRITICAL` [CVE-2026-95855](https://github.com/advisories/GHSA-jwj7-74jh-p5c4) | CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT | 2026-12-09
-- `CRITICAL` [CVE-2026-110796](https://github.com/advisories/GHSA-45f2-5q3r-xgg6) | ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2 | 2026-12-09
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-10 18:13 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-11 19:36 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
