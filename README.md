@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
+- `CRITICAL` [GHSA-hmvv-g278-4x95](https://github.com/advisories/GHSA-hmvv-g278-4x95) | Convex-dev/auth: Account takeover via verification-code brute force | 2026-12-12
+- `CRITICAL` [GHSA-xgmw-vgg5-rr4v](https://github.com/advisories/GHSA-xgmw-vgg5-rr4v) | Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerabi... | 2026-12-11
+- `CRITICAL` [CVE-2026-135352](https://github.com/advisories/GHSA-4jrm-58g5-fxfv) | MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution | 2026-12-11
+- `CRITICAL` [CVE-2026-95858](https://github.com/advisories/GHSA-xv5j-cwgj-22r4) | CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when req... | 2026-12-11
 - `CRITICAL` [CVE-2026-63631](https://github.com/advisories/GHSA-r7g8-78wq-m666) | Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorizati... | 2026-12-11
-- `CRITICAL` [CVE-2026-77402](https://github.com/advisories/GHSA-c84m-p8px-4wpx) | Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write | 2026-12-11
-- `CRITICAL` [CVE-2026-77624](https://github.com/advisories/GHSA-xx8h-gw9m-m95p) | Kargo: Privilege escalation via Generic Resource Creation API Endpoints | 2026-12-11
-- `CRITICAL` [CVE-2026-129245](https://github.com/advisories/GHSA-hgm3-wq4h-8vvq) | GeoServer: Unauthenticated remote command execution via WFS stored query chain | 2026-12-09
-- `CRITICAL` [CVE-2026-129311](https://github.com/advisories/GHSA-7h2h-f5h3-mjg5) | Enclave: Sandbox escape through host-realm functions behind the membrane in enclave-vm/core | 2026-12-09
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-11 19:36 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-12 18:15 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
