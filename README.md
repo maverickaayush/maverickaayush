@@ -75,7 +75,7 @@ Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 - `CRITICAL` [CVE-2026-95858](https://github.com/advisories/GHSA-xv5j-cwgj-22r4) | CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when req... | 2026-12-11
 - `CRITICAL` [CVE-2026-63631](https://github.com/advisories/GHSA-r7g8-78wq-m666) | Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorizati... | 2026-12-11
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-12 18:15 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-13 17:45 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
