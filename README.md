@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
+- `CRITICAL` [GHSA-v5f6-vr9p-5pr6](https://github.com/advisories/GHSA-v5f6-vr9p-5pr6) | Convex Auth v1: Account takeover with phone sign-in | 2026-12-14
+- `CRITICAL` [GHSA-8294-qrgq-r2pw](https://github.com/advisories/GHSA-8294-qrgq-r2pw) | Convex Auth v1: Password brute force bypassing the sign-in rate limit | 2026-12-14
 - `CRITICAL` [GHSA-hmvv-g278-4x95](https://github.com/advisories/GHSA-hmvv-g278-4x95) | Convex-dev/auth: Account takeover via verification-code brute force | 2026-12-12
 - `CRITICAL` [GHSA-xgmw-vgg5-rr4v](https://github.com/advisories/GHSA-xgmw-vgg5-rr4v) | Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerabi... | 2026-12-11
 - `CRITICAL` [CVE-2026-135352](https://github.com/advisories/GHSA-4jrm-58g5-fxfv) | MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution | 2026-12-11
-- `CRITICAL` [CVE-2026-95858](https://github.com/advisories/GHSA-xv5j-cwgj-22r4) | CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when req... | 2026-12-11
-- `CRITICAL` [CVE-2026-63631](https://github.com/advisories/GHSA-r7g8-78wq-m666) | Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorizati... | 2026-12-11
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-13 17:45 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-14 19:18 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
