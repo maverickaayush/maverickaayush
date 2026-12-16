@@ -75,7 +75,7 @@ Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 - `CRITICAL` [GHSA-xgmw-vgg5-rr4v](https://github.com/advisories/GHSA-xgmw-vgg5-rr4v) | Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerabi... | 2026-12-11
 - `CRITICAL` [CVE-2026-135352](https://github.com/advisories/GHSA-4jrm-58g5-fxfv) | MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution | 2026-12-11
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-15 23:08 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-16 14:24 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
