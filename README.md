@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
+- `CRITICAL` [CVE-2026-133968](https://github.com/advisories/GHSA-qc22-rmgc-vg94) | MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write | 2026-12-16
+- `CRITICAL` [CVE-2026-140097](https://github.com/advisories/GHSA-p4f5-76q4-ffq7) | Vite: Network-exposed development server permits remote code execution | 2026-12-16
 - `CRITICAL` [GHSA-v5f6-vr9p-5pr6](https://github.com/advisories/GHSA-v5f6-vr9p-5pr6) | Convex Auth v1: Account takeover with phone sign-in | 2026-12-14
 - `CRITICAL` [GHSA-8294-qrgq-r2pw](https://github.com/advisories/GHSA-8294-qrgq-r2pw) | Convex Auth v1: Password brute force bypassing the sign-in rate limit | 2026-12-14
 - `CRITICAL` [GHSA-hmvv-g278-4x95](https://github.com/advisories/GHSA-hmvv-g278-4x95) | Convex-dev/auth: Account takeover via verification-code brute force | 2026-12-12
-- `CRITICAL` [GHSA-xgmw-vgg5-rr4v](https://github.com/advisories/GHSA-xgmw-vgg5-rr4v) | Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerabi... | 2026-12-11
-- `CRITICAL` [CVE-2026-135352](https://github.com/advisories/GHSA-4jrm-58g5-fxfv) | MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution | 2026-12-11
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-16 14:24 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-17 09:52 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
