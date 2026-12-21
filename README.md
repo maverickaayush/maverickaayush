@@ -75,7 +75,7 @@ Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 - `CRITICAL` [GHSA-v5f6-vr9p-5pr6](https://github.com/advisories/GHSA-v5f6-vr9p-5pr6) | Convex Auth v1: Account takeover with phone sign-in | 2026-12-14
 - `CRITICAL` [GHSA-8294-qrgq-r2pw](https://github.com/advisories/GHSA-8294-qrgq-r2pw) | Convex Auth v1: Password brute force bypassing the sign-in rate limit | 2026-12-14
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-20 09:24 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-21 10:36 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
