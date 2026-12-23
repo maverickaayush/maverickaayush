@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
-- `CRITICAL` [CVE-2026-143945](https://github.com/advisories/GHSA-x786-6gw9-p85p) | Node.js: V8's JSON parser has a use-after-free | 2026-12-17
-- `CRITICAL` [CVE-2026-133968](https://github.com/advisories/GHSA-qc22-rmgc-vg94) | MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write | 2026-12-16
-- `CRITICAL` [CVE-2026-140097](https://github.com/advisories/GHSA-p4f5-76q4-ffq7) | Vite: Network-exposed development server permits remote code execution | 2026-12-16
-- `CRITICAL` [GHSA-v5f6-vr9p-5pr6](https://github.com/advisories/GHSA-v5f6-vr9p-5pr6) | Convex Auth v1: Account takeover with phone sign-in | 2026-12-14
-- `CRITICAL` [GHSA-8294-qrgq-r2pw](https://github.com/advisories/GHSA-8294-qrgq-r2pw) | Convex Auth v1: Password brute force bypassing the sign-in rate limit | 2026-12-14
+- `CRITICAL` [CVE-2026-97386](https://github.com/advisories/GHSA-cj6c-8r52-wgg4) | AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer | 2026-12-22
+- `CRITICAL` [CVE-2026-63468](https://github.com/advisories/GHSA-f4gj-9m66-8rcx) | OpenAM has remote code execution via XACML policy import | 2026-12-22
+- `CRITICAL` [CVE-2026-62261](https://github.com/advisories/GHSA-5hgj-6j53-p729) | OpenAM: Groovy script sandbox escape leads to authenticated RCE | 2026-12-22
+- `CRITICAL` [CVE-2026-145650](https://github.com/advisories/GHSA-jg5c-8mvg-5wph) | pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes file... | 2026-12-22
+- `CRITICAL` [CVE-2026-93606](https://github.com/advisories/GHSA-6454-5x88-m6jw) | vm2 host Promise species handling allows sandbox escape | 2026-12-22
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-22 10:15 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-23 10:01 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
