@@ -75,7 +75,7 @@ Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 - `CRITICAL` [CVE-2026-145650](https://github.com/advisories/GHSA-jg5c-8mvg-5wph) | pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes file... | 2026-12-22
 - `CRITICAL` [CVE-2026-93606](https://github.com/advisories/GHSA-6454-5x88-m6jw) | vm2 host Promise species handling allows sandbox escape | 2026-12-22
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-24 10:24 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-25 10:35 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
