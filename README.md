@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
+- `CRITICAL` [GHSA-764j-84wf-2r33](https://github.com/advisories/GHSA-764j-84wf-2r33) | brotlic-sys has out-of-bounds write in bundled brotli C decoder | 2026-12-29
+- `CRITICAL` [GHSA-x524-jrqf-vwq6](https://github.com/advisories/GHSA-x524-jrqf-vwq6) | Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497) | 2026-12-29
 - `CRITICAL` [CVE-2026-161211](https://github.com/advisories/GHSA-h42g-x9f9-rgvr) | Validator has remote code execution in the checker service through request-supplied schemas | 2026-12-28
 - `CRITICAL` [CVE-2026-97386](https://github.com/advisories/GHSA-cj6c-8r52-wgg4) | AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer | 2026-12-22
 - `CRITICAL` [CVE-2026-63468](https://github.com/advisories/GHSA-f4gj-9m66-8rcx) | OpenAM has remote code execution via XACML policy import | 2026-12-22
-- `CRITICAL` [CVE-2026-62261](https://github.com/advisories/GHSA-5hgj-6j53-p729) | OpenAM: Groovy script sandbox escape leads to authenticated RCE | 2026-12-22
-- `CRITICAL` [CVE-2026-145650](https://github.com/advisories/GHSA-jg5c-8mvg-5wph) | pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes file... | 2026-12-22
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-29 10:59 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-30 10:46 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
