@@ -69,13 +69,13 @@ seed device -> CDP/LLDP discovery -> normalized config -> CIS / NIST 800-53 / DI
 Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 
 <!-- ADVISORIES:START -->
+- `CRITICAL` [CVE-2026-15978](https://github.com/advisories/GHSA-cpqq-22v3-2wfm) | SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-t... | 2026-12-30
+- `CRITICAL` [CVE-2026-162279](https://github.com/advisories/GHSA-7r39-x8rp-x2hf) | debug: Remote debugger cookie is not checked for some kinds of clients | 2026-12-30
+- `CRITICAL` [CVE-2026-162280](https://github.com/advisories/GHSA-wg5r-4h8f-3w25) | debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel | 2026-12-30
+- `CRITICAL` [CVE-2026-64625](https://github.com/advisories/GHSA-rc5x-vh5v-473f) | AVideo has an incomplete fix for CVE-2026-45578: execAsync() re-wrapping in sh -c "…" | 2026-12-30
 - `CRITICAL` [GHSA-764j-84wf-2r33](https://github.com/advisories/GHSA-764j-84wf-2r33) | brotlic-sys has out-of-bounds write in bundled brotli C decoder | 2026-12-29
-- `CRITICAL` [GHSA-x524-jrqf-vwq6](https://github.com/advisories/GHSA-x524-jrqf-vwq6) | Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497) | 2026-12-29
-- `CRITICAL` [CVE-2026-161211](https://github.com/advisories/GHSA-h42g-x9f9-rgvr) | Validator has remote code execution in the checker service through request-supplied schemas | 2026-12-28
-- `CRITICAL` [CVE-2026-97386](https://github.com/advisories/GHSA-cj6c-8r52-wgg4) | AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer | 2026-12-22
-- `CRITICAL` [CVE-2026-63468](https://github.com/advisories/GHSA-f4gj-9m66-8rcx) | OpenAM has remote code execution via XACML policy import | 2026-12-22
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-30 10:46 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2026-12-31 10:57 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ls skills/
