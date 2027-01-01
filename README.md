@@ -56,7 +56,7 @@ Latest critical, GitHub-reviewed advisories. Refreshed daily by a GitHub Action.
 - `CRITICAL` [CVE-2026-64625](https://github.com/advisories/GHSA-rc5x-vh5v-473f) | AVideo has an incomplete fix for CVE-2026-45578: execAsync() re-wrapping in sh -c "…" | 2026-12-30
 - `CRITICAL` [GHSA-764j-84wf-2r33](https://github.com/advisories/GHSA-764j-84wf-2r33) | brotlic-sys has out-of-bounds write in bundled brotli C decoder | 2026-12-29
 
-<sub>Source: GitHub Advisory Database | synced 2026-12-31 10:57 UTC</sub>
+<sub>Source: GitHub Advisory Database | synced 2027-01-01 08:32 UTC</sub>
 <!-- ADVISORIES:END -->
 
 ## ~$ ./connect
